@@ -1,0 +1,17 @@
+@HOST=http://localhost
+@PORT=8080
+
+@BASEURL={{HOST}}:{{PORT}}
+
+### 
+# @name createUser
+POST {{BASEURL}}/users
+Content-Type: application/json
+
+{
+    "id": 1,
+    "name": "jonas eduardo",
+    "email": "jonas@eduardo.com"
+}
+
+
